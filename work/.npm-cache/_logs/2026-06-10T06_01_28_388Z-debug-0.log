@@ -1,0 +1,942 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.3
+2 info using node@v22.18.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\.npmrc
+5 silly config load:file:C:\Users\Admin\.npmrc
+6 silly config load:file:C:\Users\Admin\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install"
+9 verbose logfile logs-max:10 dir:C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\.npm-cache\_logs\2026-06-10T06_01_28_388Z-
+10 verbose logfile C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\.npm-cache\_logs\2026-06-10T06_01_28_388Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly idealTree buildDeps
+14 silly fetch manifest tailwindcss@^3.4.17
+15 silly packumentCache full:https://registry.npmjs.org/tailwindcss cache-miss
+16 http cache https://registry.npmjs.org/tailwindcss 219ms (cache hit)
+17 silly packumentCache full:https://registry.npmjs.org/tailwindcss set size:10623774 disposed:false
+18 silly placeDep ROOT tailwindcss@3.4.19 REPLACE for: shri-maa-varahi-jyotish-karyalay@1.0.0 want: ^3.4.17
+19 silly fetch manifest arg@^5.0.2
+20 silly packumentCache full:https://registry.npmjs.org/arg cache-miss
+21 silly fetch manifest dlv@^1.1.3
+22 silly packumentCache full:https://registry.npmjs.org/dlv cache-miss
+23 silly fetch manifest jiti@^1.21.7
+24 silly packumentCache full:https://registry.npmjs.org/jiti cache-miss
+25 silly fetch manifest is-glob@^4.0.3
+26 silly packumentCache full:https://registry.npmjs.org/is-glob cache-miss
+27 silly fetch manifest resolve@^1.22.8
+28 silly packumentCache full:https://registry.npmjs.org/resolve cache-miss
+29 silly fetch manifest sucrase@^3.35.0
+30 silly packumentCache full:https://registry.npmjs.org/sucrase cache-miss
+31 silly fetch manifest chokidar@^3.6.0
+32 silly packumentCache full:https://registry.npmjs.org/chokidar cache-miss
+33 http cache https://registry.npmjs.org/jiti 179ms (cache hit)
+34 silly packumentCache full:https://registry.npmjs.org/jiti set size:387989 disposed:false
+35 silly fetch manifest fast-glob@^3.3.2
+36 silly packumentCache full:https://registry.npmjs.org/fast-glob cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/dlv 534ms (cache miss)
+38 silly packumentCache full:https://registry.npmjs.org/dlv set size:undefined disposed:false
+39 silly fetch manifest lilconfig@^3.1.3
+40 silly packumentCache full:https://registry.npmjs.org/lilconfig cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/is-glob 546ms (cache miss)
+42 silly packumentCache full:https://registry.npmjs.org/is-glob set size:undefined disposed:false
+43 silly fetch manifest didyoumean@^1.2.2
+44 silly packumentCache full:https://registry.npmjs.org/didyoumean cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/arg 569ms (cache miss)
+46 silly packumentCache full:https://registry.npmjs.org/arg set size:undefined disposed:false
+47 silly fetch manifest micromatch@^4.0.8
+48 silly packumentCache full:https://registry.npmjs.org/micromatch cache-miss
+49 http fetch GET 200 https://registry.npmjs.org/resolve 590ms (cache miss)
+50 silly packumentCache full:https://registry.npmjs.org/resolve set size:undefined disposed:false
+51 silly fetch manifest postcss-js@^4.0.1
+52 silly packumentCache full:https://registry.npmjs.org/postcss-js cache-miss
+53 http fetch GET 200 https://registry.npmjs.org/fast-glob 413ms (cache miss)
+54 silly packumentCache full:https://registry.npmjs.org/fast-glob set size:undefined disposed:false
+55 silly fetch manifest glob-parent@^6.0.2
+56 silly packumentCache full:https://registry.npmjs.org/glob-parent cache-miss
+57 http fetch GET 200 https://registry.npmjs.org/chokidar 616ms (cache miss)
+58 silly packumentCache full:https://registry.npmjs.org/chokidar set size:undefined disposed:false
+59 silly fetch manifest object-hash@^3.0.0
+60 silly packumentCache full:https://registry.npmjs.org/object-hash cache-miss
+61 http fetch GET 200 https://registry.npmjs.org/sucrase 645ms (cache miss)
+62 silly packumentCache full:https://registry.npmjs.org/sucrase set size:undefined disposed:false
+63 silly fetch manifest normalize-path@^3.0.0
+64 silly packumentCache full:https://registry.npmjs.org/normalize-path cache-miss
+65 http fetch GET 200 https://registry.npmjs.org/lilconfig 139ms (cache miss)
+66 silly packumentCache full:https://registry.npmjs.org/lilconfig set size:undefined disposed:false
+67 silly fetch manifest postcss-import@^15.1.0
+68 silly packumentCache full:https://registry.npmjs.org/postcss-import cache-miss
+69 http fetch GET 200 https://registry.npmjs.org/didyoumean 157ms (cache miss)
+70 silly packumentCache full:https://registry.npmjs.org/didyoumean set size:undefined disposed:false
+71 silly fetch manifest postcss-nested@^6.2.0
+72 silly packumentCache full:https://registry.npmjs.org/postcss-nested cache-miss
+73 http fetch GET 200 https://registry.npmjs.org/micromatch 161ms (cache miss)
+74 silly packumentCache full:https://registry.npmjs.org/micromatch set size:undefined disposed:false
+75 silly fetch manifest postcss-load-config@^4.0.2 || ^5.0 || ^6.0
+76 silly packumentCache full:https://registry.npmjs.org/postcss-load-config cache-miss
+77 http fetch GET 200 https://registry.npmjs.org/postcss-js 153ms (cache miss)
+78 silly packumentCache full:https://registry.npmjs.org/postcss-js set size:undefined disposed:false
+79 silly fetch manifest postcss-selector-parser@^6.1.2
+80 silly packumentCache full:https://registry.npmjs.org/postcss-selector-parser cache-miss
+81 http fetch GET 200 https://registry.npmjs.org/glob-parent 154ms (cache miss)
+82 silly packumentCache full:https://registry.npmjs.org/glob-parent set size:undefined disposed:false
+83 http fetch GET 200 https://registry.npmjs.org/object-hash 138ms (cache miss)
+84 silly packumentCache full:https://registry.npmjs.org/object-hash set size:undefined disposed:false
+85 http fetch GET 200 https://registry.npmjs.org/normalize-path 121ms (cache miss)
+86 silly packumentCache full:https://registry.npmjs.org/normalize-path set size:undefined disposed:false
+87 http fetch GET 200 https://registry.npmjs.org/postcss-import 110ms (cache miss)
+88 silly packumentCache full:https://registry.npmjs.org/postcss-import set size:undefined disposed:false
+89 http fetch GET 200 https://registry.npmjs.org/postcss-nested 100ms (cache miss)
+90 silly packumentCache full:https://registry.npmjs.org/postcss-nested set size:undefined disposed:false
+91 http fetch GET 200 https://registry.npmjs.org/postcss-load-config 115ms (cache miss)
+92 silly packumentCache full:https://registry.npmjs.org/postcss-load-config set size:undefined disposed:false
+93 http fetch GET 200 https://registry.npmjs.org/postcss-selector-parser 117ms (cache miss)
+94 silly packumentCache full:https://registry.npmjs.org/postcss-selector-parser set size:undefined disposed:false
+95 silly fetch manifest tailwindcss@4.3.0
+96 silly packumentCache full:https://registry.npmjs.org/tailwindcss cache-miss
+97 http cache https://registry.npmjs.org/tailwindcss 60ms (cache hit)
+98 silly packumentCache full:https://registry.npmjs.org/tailwindcss set size:10623774 disposed:false
+99 silly placeDep node_modules/@tailwindcss/node tailwindcss@4.3.0 OK for: @tailwindcss/node@4.3.0 want: 4.3.0
+100 silly placeDep node_modules/@tailwindcss/postcss tailwindcss@4.3.0 OK for: @tailwindcss/postcss@4.3.0 want: 4.3.0
+101 silly fetch manifest postcss@^8.4.47
+102 silly packumentCache full:https://registry.npmjs.org/postcss cache-miss
+103 http cache https://registry.npmjs.org/postcss 23ms (cache hit)
+104 silly packumentCache full:https://registry.npmjs.org/postcss set size:723316 disposed:false
+105 silly fetch manifest tsx@^4.8.1
+106 silly packumentCache full:https://registry.npmjs.org/tsx cache-miss
+107 http cache https://registry.npmjs.org/tsx 16ms (cache hit)
+108 silly packumentCache full:https://registry.npmjs.org/tsx set size:304668 disposed:false
+109 silly fetch manifest yaml@^2.4.2
+110 silly packumentCache full:https://registry.npmjs.org/yaml cache-miss
+111 http cache https://registry.npmjs.org/yaml 18ms (cache hit)
+112 silly packumentCache full:https://registry.npmjs.org/yaml set size:385754 disposed:false
+113 silly placeDep ROOT arg@5.0.2 OK for: tailwindcss@3.4.19 want: ^5.0.2
+114 silly placeDep ROOT chokidar@3.6.0 OK for: tailwindcss@3.4.19 want: ^3.6.0
+115 silly placeDep ROOT didyoumean@1.2.2 OK for: tailwindcss@3.4.19 want: ^1.2.2
+116 silly placeDep ROOT dlv@1.1.3 OK for: tailwindcss@3.4.19 want: ^1.1.3
+117 silly placeDep ROOT fast-glob@3.3.3 OK for: tailwindcss@3.4.19 want: ^3.3.2
+118 silly placeDep ROOT glob-parent@6.0.2 OK for: tailwindcss@3.4.19 want: ^6.0.2
+119 silly placeDep ROOT is-glob@4.0.3 OK for: tailwindcss@3.4.19 want: ^4.0.3
+120 silly placeDep node_modules/tailwindcss jiti@1.21.7 OK for: tailwindcss@3.4.19 want: ^1.21.7
+121 silly placeDep ROOT lilconfig@3.1.3 OK for: tailwindcss@3.4.19 want: ^3.1.3
+122 silly placeDep ROOT micromatch@4.0.8 OK for: tailwindcss@3.4.19 want: ^4.0.8
+123 silly placeDep ROOT normalize-path@3.0.0 OK for: tailwindcss@3.4.19 want: ^3.0.0
+124 silly placeDep ROOT object-hash@3.0.0 OK for: tailwindcss@3.4.19 want: ^3.0.0
+125 silly placeDep ROOT postcss-import@15.1.0 OK for: tailwindcss@3.4.19 want: ^15.1.0
+126 silly placeDep ROOT postcss-js@4.1.0 OK for: tailwindcss@3.4.19 want: ^4.0.1
+127 silly placeDep ROOT postcss-load-config@6.0.1 OK for: tailwindcss@3.4.19 want: ^4.0.2 || ^5.0 || ^6.0
+128 silly placeDep ROOT postcss-nested@6.2.0 OK for: tailwindcss@3.4.19 want: ^6.2.0
+129 silly placeDep ROOT postcss-selector-parser@6.1.2 OK for: tailwindcss@3.4.19 want: ^6.1.2
+130 silly placeDep ROOT resolve@1.22.12 OK for: tailwindcss@3.4.19 want: ^1.22.8
+131 silly placeDep ROOT sucrase@3.35.1 OK for: tailwindcss@3.4.19 want: ^3.35.0
+132 silly fetch manifest braces@~3.0.2
+133 silly packumentCache full:https://registry.npmjs.org/braces cache-miss
+134 silly fetch manifest is-glob@~4.0.1
+135 silly packumentCache full:https://registry.npmjs.org/is-glob cache-miss
+136 silly fetch manifest anymatch@~3.1.2
+137 silly packumentCache full:https://registry.npmjs.org/anymatch cache-miss
+138 silly fetch manifest readdirp@~3.6.0
+139 silly packumentCache full:https://registry.npmjs.org/readdirp cache-miss
+140 silly fetch manifest glob-parent@~5.1.2
+141 silly packumentCache full:https://registry.npmjs.org/glob-parent cache-miss
+142 silly fetch manifest is-binary-path@~2.1.0
+143 silly packumentCache full:https://registry.npmjs.org/is-binary-path cache-miss
+144 silly fetch manifest normalize-path@~3.0.0
+145 silly packumentCache full:https://registry.npmjs.org/normalize-path cache-miss
+146 http cache https://registry.npmjs.org/is-glob 38ms (cache hit)
+147 silly packumentCache full:https://registry.npmjs.org/is-glob set size:40530 disposed:false
+148 silly fetch manifest @nodelib/fs.stat@^2.0.2
+149 silly packumentCache full:https://registry.npmjs.org/@nodelib%2ffs.stat cache-miss
+150 http cache https://registry.npmjs.org/glob-parent 44ms (cache hit)
+151 silly packumentCache full:https://registry.npmjs.org/glob-parent set size:42445 disposed:false
+152 silly fetch manifest @nodelib/fs.walk@^1.2.3
+153 silly packumentCache full:https://registry.npmjs.org/@nodelib%2ffs.walk cache-miss
+154 http cache https://registry.npmjs.org/normalize-path 46ms (cache hit)
+155 silly packumentCache full:https://registry.npmjs.org/normalize-path set size:28713 disposed:false
+156 silly fetch manifest glob-parent@^5.1.2
+157 silly packumentCache full:https://registry.npmjs.org/glob-parent cache-hit
+158 silly fetch manifest merge2@^1.3.0
+159 silly packumentCache full:https://registry.npmjs.org/merge2 cache-miss
+160 http fetch GET 200 https://registry.npmjs.org/anymatch 126ms (cache miss)
+161 silly packumentCache full:https://registry.npmjs.org/anymatch set size:undefined disposed:false
+162 silly fetch manifest is-extglob@^2.1.1
+163 silly packumentCache full:https://registry.npmjs.org/is-extglob cache-miss
+164 http fetch GET 200 https://registry.npmjs.org/is-binary-path 141ms (cache miss)
+165 silly packumentCache full:https://registry.npmjs.org/is-binary-path set size:undefined disposed:false
+166 silly fetch manifest braces@^3.0.3
+167 silly packumentCache full:https://registry.npmjs.org/braces cache-miss
+168 http fetch GET 200 https://registry.npmjs.org/braces 155ms (cache miss)
+169 silly packumentCache full:https://registry.npmjs.org/braces set size:undefined disposed:false
+170 silly fetch manifest picomatch@^2.3.1
+171 silly packumentCache full:https://registry.npmjs.org/picomatch cache-miss
+172 http fetch GET 200 https://registry.npmjs.org/readdirp 159ms (cache miss)
+173 silly packumentCache full:https://registry.npmjs.org/readdirp set size:undefined disposed:false
+174 silly fetch manifest resolve@^1.1.7
+175 silly packumentCache full:https://registry.npmjs.org/resolve cache-miss
+176 http fetch GET 200 https://registry.npmjs.org/@nodelib%2ffs.stat 125ms (cache miss)
+177 silly packumentCache full:https://registry.npmjs.org/@nodelib%2ffs.stat set size:undefined disposed:false
+178 silly fetch manifest read-cache@^1.0.0
+179 silly packumentCache full:https://registry.npmjs.org/read-cache cache-miss
+180 http fetch GET 200 https://registry.npmjs.org/merge2 138ms (cache miss)
+181 silly packumentCache full:https://registry.npmjs.org/merge2 set size:undefined disposed:false
+182 silly fetch manifest camelcase-css@^2.0.1
+183 silly packumentCache full:https://registry.npmjs.org/camelcase-css cache-miss
+184 http cache https://registry.npmjs.org/resolve 44ms (cache hit)
+185 silly packumentCache full:https://registry.npmjs.org/resolve set size:244568 disposed:false
+186 silly fetch manifest postcss-selector-parser@^6.1.1
+187 silly packumentCache full:https://registry.npmjs.org/postcss-selector-parser cache-miss
+188 http fetch GET 200 https://registry.npmjs.org/@nodelib%2ffs.walk 167ms (cache miss)
+189 silly packumentCache full:https://registry.npmjs.org/@nodelib%2ffs.walk set size:undefined disposed:false
+190 silly fetch manifest cssesc@^3.0.0
+191 silly packumentCache full:https://registry.npmjs.org/cssesc cache-miss
+192 http cache https://registry.npmjs.org/picomatch 63ms (cache hit)
+193 silly packumentCache full:https://registry.npmjs.org/picomatch set size:126376 disposed:false
+194 silly fetch manifest util-deprecate@^1.0.2
+195 silly packumentCache full:https://registry.npmjs.org/util-deprecate cache-miss
+196 http fetch GET 200 https://registry.npmjs.org/is-extglob 112ms (cache miss)
+197 silly packumentCache full:https://registry.npmjs.org/is-extglob set size:undefined disposed:false
+198 silly fetch manifest es-errors@^1.3.0
+199 silly packumentCache full:https://registry.npmjs.org/es-errors cache-miss
+200 http cache https://registry.npmjs.org/postcss-selector-parser 37ms (cache hit)
+201 silly packumentCache full:https://registry.npmjs.org/postcss-selector-parser set size:182531 disposed:false
+202 silly fetch manifest path-parse@^1.0.7
+203 silly packumentCache full:https://registry.npmjs.org/path-parse cache-miss
+204 http fetch GET 200 https://registry.npmjs.org/braces 116ms (cache miss)
+205 silly packumentCache full:https://registry.npmjs.org/braces set size:undefined disposed:false
+206 silly fetch manifest is-core-module@^2.16.1
+207 silly packumentCache full:https://registry.npmjs.org/is-core-module cache-miss
+208 http fetch GET 200 https://registry.npmjs.org/read-cache 114ms (cache miss)
+209 silly packumentCache full:https://registry.npmjs.org/read-cache set size:undefined disposed:false
+210 silly fetch manifest supports-preserve-symlinks-flag@^1.0.0
+211 silly packumentCache full:https://registry.npmjs.org/supports-preserve-symlinks-flag cache-miss
+212 http fetch GET 200 https://registry.npmjs.org/camelcase-css 96ms (cache miss)
+213 silly packumentCache full:https://registry.npmjs.org/camelcase-css set size:undefined disposed:false
+214 silly fetch manifest commander@^4.0.0
+215 silly packumentCache full:https://registry.npmjs.org/commander cache-miss
+216 http fetch GET 200 https://registry.npmjs.org/cssesc 107ms (cache miss)
+217 silly packumentCache full:https://registry.npmjs.org/cssesc set size:undefined disposed:false
+218 silly fetch manifest lines-and-columns@^1.1.6
+219 silly packumentCache full:https://registry.npmjs.org/lines-and-columns cache-miss
+220 http fetch GET 200 https://registry.npmjs.org/path-parse 80ms (cache miss)
+221 silly packumentCache full:https://registry.npmjs.org/path-parse set size:undefined disposed:false
+222 silly fetch manifest mz@^2.7.0
+223 silly packumentCache full:https://registry.npmjs.org/mz cache-miss
+224 http fetch GET 200 https://registry.npmjs.org/es-errors 99ms (cache miss)
+225 silly packumentCache full:https://registry.npmjs.org/es-errors set size:undefined disposed:false
+226 silly fetch manifest pirates@^4.0.1
+227 silly packumentCache full:https://registry.npmjs.org/pirates cache-miss
+228 http fetch GET 200 https://registry.npmjs.org/util-deprecate 134ms (cache miss)
+229 silly packumentCache full:https://registry.npmjs.org/util-deprecate set size:undefined disposed:false
+230 silly fetch manifest ts-interface-checker@^0.1.9
+231 silly packumentCache full:https://registry.npmjs.org/ts-interface-checker cache-miss
+232 http fetch GET 200 https://registry.npmjs.org/supports-preserve-symlinks-flag 97ms (cache miss)
+233 silly packumentCache full:https://registry.npmjs.org/supports-preserve-symlinks-flag set size:undefined disposed:false
+234 http fetch GET 200 https://registry.npmjs.org/is-core-module 117ms (cache miss)
+235 silly packumentCache full:https://registry.npmjs.org/is-core-module set size:undefined disposed:false
+236 http fetch GET 200 https://registry.npmjs.org/commander 136ms (cache miss)
+237 silly packumentCache full:https://registry.npmjs.org/commander set size:undefined disposed:false
+238 http fetch GET 200 https://registry.npmjs.org/lines-and-columns 120ms (cache miss)
+239 silly packumentCache full:https://registry.npmjs.org/lines-and-columns set size:undefined disposed:false
+240 http fetch GET 200 https://registry.npmjs.org/ts-interface-checker 106ms (cache miss)
+241 silly packumentCache full:https://registry.npmjs.org/ts-interface-checker set size:undefined disposed:false
+242 http fetch GET 200 https://registry.npmjs.org/pirates 125ms (cache miss)
+243 silly packumentCache full:https://registry.npmjs.org/pirates set size:undefined disposed:false
+244 http fetch GET 200 https://registry.npmjs.org/mz 136ms (cache miss)
+245 silly packumentCache full:https://registry.npmjs.org/mz set size:undefined disposed:false
+246 silly placeDep ROOT anymatch@3.1.3 OK for: chokidar@3.6.0 want: ~3.1.2
+247 silly placeDep ROOT braces@3.0.3 OK for: chokidar@3.6.0 want: ~3.0.2
+248 silly placeDep node_modules/chokidar glob-parent@5.1.2 OK for: chokidar@3.6.0 want: ~5.1.2
+249 silly placeDep ROOT is-binary-path@2.1.0 OK for: chokidar@3.6.0 want: ~2.1.0
+250 silly placeDep ROOT readdirp@3.6.0 OK for: chokidar@3.6.0 want: ~3.6.0
+251 silly fetch manifest picomatch@^2.0.4
+252 silly packumentCache full:https://registry.npmjs.org/picomatch cache-hit
+253 silly fetch manifest fill-range@^7.1.1
+254 silly packumentCache full:https://registry.npmjs.org/fill-range cache-miss
+255 silly fetch manifest binary-extensions@^2.0.0
+256 silly packumentCache full:https://registry.npmjs.org/binary-extensions cache-miss
+257 silly fetch manifest picomatch@^2.2.1
+258 silly packumentCache full:https://registry.npmjs.org/picomatch cache-hit
+259 http fetch GET 200 https://registry.npmjs.org/fill-range 121ms (cache miss)
+260 silly packumentCache full:https://registry.npmjs.org/fill-range set size:undefined disposed:false
+261 http fetch GET 200 https://registry.npmjs.org/binary-extensions 129ms (cache miss)
+262 silly packumentCache full:https://registry.npmjs.org/binary-extensions set size:undefined disposed:false
+263 silly placeDep node_modules/anymatch picomatch@2.3.2 OK for: anymatch@3.1.3 want: ^2.0.4
+264 silly placeDep ROOT fill-range@7.1.1 OK for: braces@3.0.3 want: ^7.1.1
+265 silly fetch manifest to-regex-range@^5.0.1
+266 silly packumentCache full:https://registry.npmjs.org/to-regex-range cache-miss
+267 http fetch GET 200 https://registry.npmjs.org/to-regex-range 135ms (cache miss)
+268 silly packumentCache full:https://registry.npmjs.org/to-regex-range set size:undefined disposed:false
+269 silly placeDep ROOT @nodelib/fs.stat@2.0.5 OK for: fast-glob@3.3.3 want: ^2.0.2
+270 silly placeDep ROOT @nodelib/fs.walk@1.2.8 OK for: fast-glob@3.3.3 want: ^1.2.3
+271 silly placeDep node_modules/fast-glob glob-parent@5.1.2 OK for: fast-glob@3.3.3 want: ^5.1.2
+272 silly placeDep ROOT merge2@1.4.1 OK for: fast-glob@3.3.3 want: ^1.3.0
+273 silly fetch manifest fastq@^1.6.0
+274 silly packumentCache full:https://registry.npmjs.org/fastq cache-miss
+275 silly fetch manifest @nodelib/fs.scandir@2.1.5
+276 silly packumentCache full:https://registry.npmjs.org/@nodelib%2ffs.scandir cache-miss
+277 http fetch GET 200 https://registry.npmjs.org/fastq 111ms (cache miss)
+278 silly packumentCache full:https://registry.npmjs.org/fastq set size:undefined disposed:false
+279 http fetch GET 200 https://registry.npmjs.org/@nodelib%2ffs.scandir 119ms (cache miss)
+280 silly packumentCache full:https://registry.npmjs.org/@nodelib%2ffs.scandir set size:undefined disposed:false
+281 silly placeDep ROOT @nodelib/fs.scandir@2.1.5 OK for: @nodelib/fs.walk@1.2.8 want: 2.1.5
+282 silly placeDep ROOT fastq@1.20.1 OK for: @nodelib/fs.walk@1.2.8 want: ^1.6.0
+283 silly fetch manifest run-parallel@^1.1.9
+284 silly packumentCache full:https://registry.npmjs.org/run-parallel cache-miss
+285 silly fetch manifest reusify@^1.0.4
+286 silly packumentCache full:https://registry.npmjs.org/reusify cache-miss
+287 http fetch GET 200 https://registry.npmjs.org/reusify 99ms (cache miss)
+288 silly packumentCache full:https://registry.npmjs.org/reusify set size:undefined disposed:false
+289 http fetch GET 200 https://registry.npmjs.org/run-parallel 102ms (cache miss)
+290 silly packumentCache full:https://registry.npmjs.org/run-parallel set size:undefined disposed:false
+291 silly placeDep ROOT run-parallel@1.2.0 OK for: @nodelib/fs.scandir@2.1.5 want: ^1.1.9
+292 silly fetch manifest queue-microtask@^1.2.2
+293 silly packumentCache full:https://registry.npmjs.org/queue-microtask cache-miss
+294 http fetch GET 200 https://registry.npmjs.org/queue-microtask 97ms (cache miss)
+295 silly packumentCache full:https://registry.npmjs.org/queue-microtask set size:undefined disposed:false
+296 silly placeDep ROOT reusify@1.1.0 OK for: fastq@1.20.1 want: ^1.0.4
+297 silly placeDep ROOT to-regex-range@5.0.1 OK for: fill-range@7.1.1 want: ^5.0.1
+298 silly fetch manifest is-number@^7.0.0
+299 silly packumentCache full:https://registry.npmjs.org/is-number cache-miss
+300 http fetch GET 200 https://registry.npmjs.org/is-number 108ms (cache miss)
+301 silly packumentCache full:https://registry.npmjs.org/is-number set size:undefined disposed:false
+302 silly placeDep ROOT binary-extensions@2.3.0 OK for: is-binary-path@2.1.0 want: ^2.0.0
+303 silly placeDep ROOT is-extglob@2.1.1 OK for: is-glob@4.0.3 want: ^2.1.1
+304 silly placeDep node_modules/micromatch picomatch@2.3.2 OK for: micromatch@4.0.8 want: ^2.3.1
+305 silly placeDep ROOT read-cache@1.0.0 OK for: postcss-import@15.1.0 want: ^1.0.0
+306 silly fetch manifest pify@^2.3.0
+307 silly packumentCache full:https://registry.npmjs.org/pify cache-miss
+308 http fetch GET 200 https://registry.npmjs.org/pify 99ms (cache miss)
+309 silly packumentCache full:https://registry.npmjs.org/pify set size:undefined disposed:false
+310 silly placeDep ROOT camelcase-css@2.0.1 OK for: postcss-js@4.1.0 want: ^2.0.1
+311 silly placeDep ROOT cssesc@3.0.0 OK for: postcss-selector-parser@6.1.2 want: ^3.0.0
+312 silly placeDep ROOT util-deprecate@1.0.2 OK for: postcss-selector-parser@6.1.2 want: ^1.0.2
+313 silly placeDep ROOT pify@2.3.0 OK for: read-cache@1.0.0 want: ^2.3.0
+314 silly placeDep node_modules/readdirp picomatch@2.3.2 OK for: readdirp@3.6.0 want: ^2.2.1
+315 silly placeDep ROOT es-errors@1.3.0 OK for: resolve@1.22.12 want: ^1.3.0
+316 silly placeDep ROOT is-core-module@2.16.2 OK for: resolve@1.22.12 want: ^2.16.1
+317 silly placeDep ROOT path-parse@1.0.7 OK for: resolve@1.22.12 want: ^1.0.7
+318 silly placeDep ROOT supports-preserve-symlinks-flag@1.0.0 OK for: resolve@1.22.12 want: ^1.0.0
+319 silly fetch manifest hasown@^2.0.3
+320 silly packumentCache full:https://registry.npmjs.org/hasown cache-miss
+321 http fetch GET 200 https://registry.npmjs.org/hasown 105ms (cache miss)
+322 silly packumentCache full:https://registry.npmjs.org/hasown set size:undefined disposed:false
+323 silly placeDep ROOT hasown@2.0.4 OK for: is-core-module@2.16.2 want: ^2.0.3
+324 silly fetch manifest function-bind@^1.1.2
+325 silly packumentCache full:https://registry.npmjs.org/function-bind cache-miss
+326 http fetch GET 200 https://registry.npmjs.org/function-bind 93ms (cache miss)
+327 silly packumentCache full:https://registry.npmjs.org/function-bind set size:undefined disposed:false
+328 silly placeDep ROOT function-bind@1.1.2 OK for: hasown@2.0.4 want: ^1.1.2
+329 silly placeDep ROOT queue-microtask@1.2.3 OK for: run-parallel@1.2.0 want: ^1.2.2
+330 silly placeDep ROOT commander@4.1.1 OK for: sucrase@3.35.1 want: ^4.0.0
+331 silly placeDep ROOT lines-and-columns@1.2.4 OK for: sucrase@3.35.1 want: ^1.1.6
+332 silly placeDep ROOT mz@2.7.0 OK for: sucrase@3.35.1 want: ^2.7.0
+333 silly placeDep ROOT pirates@4.0.7 OK for: sucrase@3.35.1 want: ^4.0.1
+334 silly placeDep ROOT ts-interface-checker@0.1.13 OK for: sucrase@3.35.1 want: ^0.1.9
+335 silly fetch manifest any-promise@^1.0.0
+336 silly packumentCache full:https://registry.npmjs.org/any-promise cache-miss
+337 silly fetch manifest object-assign@^4.0.1
+338 silly packumentCache full:https://registry.npmjs.org/object-assign cache-miss
+339 silly fetch manifest thenify-all@^1.0.0
+340 silly packumentCache full:https://registry.npmjs.org/thenify-all cache-miss
+341 http fetch GET 200 https://registry.npmjs.org/any-promise 97ms (cache miss)
+342 silly packumentCache full:https://registry.npmjs.org/any-promise set size:undefined disposed:false
+343 http fetch GET 200 https://registry.npmjs.org/thenify-all 99ms (cache miss)
+344 silly packumentCache full:https://registry.npmjs.org/thenify-all set size:undefined disposed:false
+345 http fetch GET 200 https://registry.npmjs.org/object-assign 107ms (cache miss)
+346 silly packumentCache full:https://registry.npmjs.org/object-assign set size:undefined disposed:false
+347 silly placeDep ROOT any-promise@1.3.0 OK for: mz@2.7.0 want: ^1.0.0
+348 silly placeDep ROOT object-assign@4.1.1 OK for: mz@2.7.0 want: ^4.0.1
+349 silly placeDep ROOT thenify-all@1.6.0 OK for: mz@2.7.0 want: ^1.0.0
+350 silly fetch manifest thenify@>= 3.1.0 < 4
+351 silly packumentCache full:https://registry.npmjs.org/thenify cache-miss
+352 http fetch GET 200 https://registry.npmjs.org/thenify 95ms (cache miss)
+353 silly packumentCache full:https://registry.npmjs.org/thenify set size:undefined disposed:false
+354 silly placeDep ROOT thenify@3.3.1 OK for: thenify-all@1.6.0 want: >= 3.1.0 < 4
+355 silly placeDep ROOT is-number@7.0.0 OK for: to-regex-range@5.0.1 want: ^7.0.0
+356 silly reify mark retired [
+356 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@jridgewell\\remapping'
+356 silly reify ]
+357 silly reify mark retired [
+357 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@tailwindcss\\node'
+357 silly reify ]
+358 silly reify mark retired [
+358 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@tailwindcss\\oxide'
+358 silly reify ]
+359 silly reify mark retired [
+359 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@tailwindcss\\oxide-win32-x64-msvc'
+359 silly reify ]
+360 silly reify mark retired [
+360 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@tailwindcss\\postcss'
+360 silly reify ]
+361 silly reify mark retired [
+361 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\enhanced-resolve'
+361 silly reify ]
+362 silly reify mark retired [
+362 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\graceful-fs'
+362 silly reify ]
+363 silly reify mark retired [
+363 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\magic-string'
+363 silly reify ]
+364 silly reify mark retired [
+364 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\tailwindcss'
+364 silly reify ]
+365 silly reify mark retired [
+365 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\tapable'
+365 silly reify ]
+366 silly reify moves {
+366 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@jridgewell\\remapping': 'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@jridgewell\\.remapping-gFLr1cmh',
+366 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@tailwindcss\\node': 'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@tailwindcss\\.node-vCqOB8zu',
+366 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@tailwindcss\\oxide': 'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@tailwindcss\\.oxide-FAB0Cpbe',
+366 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@tailwindcss\\oxide-win32-x64-msvc': 'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@tailwindcss\\.oxide-win32-x64-msvc-wdxlX1E4',
+366 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@tailwindcss\\postcss': 'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@tailwindcss\\.postcss-vgxlXKwM',
+366 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\enhanced-resolve': 'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\.enhanced-resolve-Yl9chkIg',
+366 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\graceful-fs': 'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\.graceful-fs-ynqOx0rh',
+366 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\magic-string': 'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\.magic-string-KVP6jW4o',
+366 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\tailwindcss': 'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\.tailwindcss-mK8LNQZ7',
+366 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\tapable': 'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\.tapable-TbKRkx5V'
+366 silly reify }
+367 silly audit bulk request {
+367 silly audit   '@alloc/quick-lru': [ '5.2.0' ],
+367 silly audit   '@babel/runtime': [ '7.29.7' ],
+367 silly audit   '@emnapi/core': [ '1.10.0' ],
+367 silly audit   '@emnapi/runtime': [ '1.10.0' ],
+367 silly audit   '@emnapi/wasi-threads': [ '1.2.1' ],
+367 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+367 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+367 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+367 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+367 silly audit   '@napi-rs/wasm-runtime': [ '1.1.5' ],
+367 silly audit   '@oxc-project/types': [ '0.133.0' ],
+367 silly audit   '@rolldown/binding-android-arm64': [ '1.0.3' ],
+367 silly audit   '@rolldown/binding-darwin-arm64': [ '1.0.3' ],
+367 silly audit   '@rolldown/binding-darwin-x64': [ '1.0.3' ],
+367 silly audit   '@rolldown/binding-freebsd-x64': [ '1.0.3' ],
+367 silly audit   '@rolldown/binding-linux-arm-gnueabihf': [ '1.0.3' ],
+367 silly audit   '@rolldown/binding-linux-arm64-gnu': [ '1.0.3' ],
+367 silly audit   '@rolldown/binding-linux-arm64-musl': [ '1.0.3' ],
+367 silly audit   '@rolldown/binding-linux-ppc64-gnu': [ '1.0.3' ],
+367 silly audit   '@rolldown/binding-linux-s390x-gnu': [ '1.0.3' ],
+367 silly audit   '@rolldown/binding-linux-x64-gnu': [ '1.0.3' ],
+367 silly audit   '@rolldown/binding-linux-x64-musl': [ '1.0.3' ],
+367 silly audit   '@rolldown/binding-openharmony-arm64': [ '1.0.3' ],
+367 silly audit   '@rolldown/binding-wasm32-wasi': [ '1.0.3' ],
+367 silly audit   '@rolldown/binding-win32-arm64-msvc': [ '1.0.3' ],
+367 silly audit   '@rolldown/binding-win32-x64-msvc': [ '1.0.3' ],
+367 silly audit   '@rolldown/pluginutils': [ '1.0.1' ],
+367 silly audit   '@tybys/wasm-util': [ '0.10.2' ],
+367 silly audit   '@vitejs/plugin-react': [ '6.0.2' ],
+367 silly audit   autoprefixer: [ '10.5.0' ],
+367 silly audit   'baseline-browser-mapping': [ '2.10.35' ],
+367 silly audit   browserslist: [ '4.28.2' ],
+367 silly audit   'caniuse-lite': [ '1.0.30001797' ],
+367 silly audit   'detect-libc': [ '2.1.2' ],
+367 silly audit   'electron-to-chromium': [ '1.5.371' ],
+367 silly audit   escalade: [ '3.2.0' ],
+367 silly audit   fdir: [ '6.5.0' ],
+367 silly audit   'fraction.js': [ '5.3.4' ],
+367 silly audit   'framer-motion': [ '12.40.0' ],
+367 silly audit   fsevents: [ '2.3.3' ],
+367 silly audit   'html-parse-stringify': [ '3.0.1' ],
+367 silly audit   i18next: [ '26.3.1' ],
+367 silly audit   jiti: [ '2.7.0', '1.21.7' ],
+367 silly audit   lightningcss: [ '1.32.0' ],
+367 silly audit   'lightningcss-android-arm64': [ '1.32.0' ],
+367 silly audit   'lightningcss-darwin-arm64': [ '1.32.0' ],
+367 silly audit   'lightningcss-darwin-x64': [ '1.32.0' ],
+367 silly audit   'lightningcss-freebsd-x64': [ '1.32.0' ],
+367 silly audit   'lightningcss-linux-arm-gnueabihf': [ '1.32.0' ],
+367 silly audit   'lightningcss-linux-arm64-gnu': [ '1.32.0' ],
+367 silly audit   'lightningcss-linux-arm64-musl': [ '1.32.0' ],
+367 silly audit   'lightningcss-linux-x64-gnu': [ '1.32.0' ],
+367 silly audit   'lightningcss-linux-x64-musl': [ '1.32.0' ],
+367 silly audit   'lightningcss-win32-arm64-msvc': [ '1.32.0' ],
+367 silly audit   'lightningcss-win32-x64-msvc': [ '1.32.0' ],
+367 silly audit   'lucide-react': [ '1.17.0' ],
+367 silly audit   'motion-dom': [ '12.40.0' ],
+367 silly audit   'motion-utils': [ '12.39.0' ],
+367 silly audit   nanoid: [ '3.3.12' ],
+367 silly audit   'node-releases': [ '2.0.47' ],
+367 silly audit   picocolors: [ '1.1.1' ],
+367 silly audit   picomatch: [ '4.0.4', '2.3.2' ],
+367 silly audit   postcss: [ '8.5.15' ],
+367 silly audit   'postcss-value-parser': [ '4.2.0' ],
+367 silly audit   react: [ '19.2.7' ],
+367 silly audit   'react-dom': [ '19.2.7' ],
+367 silly audit   'react-i18next': [ '17.0.8' ],
+367 silly audit   rolldown: [ '1.0.3' ],
+367 silly audit   scheduler: [ '0.27.0' ],
+367 silly audit   'source-map-js': [ '1.2.1' ],
+367 silly audit   tinyglobby: [ '0.2.17' ],
+367 silly audit   tslib: [ '2.8.1' ],
+367 silly audit   'update-browserslist-db': [ '1.2.3' ],
+367 silly audit   'use-sync-external-store': [ '1.6.0' ],
+367 silly audit   vite: [ '8.0.16' ],
+367 silly audit   'void-elements': [ '3.1.0' ],
+367 silly audit   tailwindcss: [ '3.4.19' ],
+367 silly audit   arg: [ '5.0.2' ],
+367 silly audit   chokidar: [ '3.6.0' ],
+367 silly audit   didyoumean: [ '1.2.2' ],
+367 silly audit   dlv: [ '1.1.3' ],
+367 silly audit   'fast-glob': [ '3.3.3' ],
+367 silly audit   'glob-parent': [ '6.0.2', '5.1.2' ],
+367 silly audit   'is-glob': [ '4.0.3' ],
+367 silly audit   lilconfig: [ '3.1.3' ],
+367 silly audit   micromatch: [ '4.0.8' ],
+367 silly audit   'normalize-path': [ '3.0.0' ],
+367 silly audit   'object-hash': [ '3.0.0' ],
+367 silly audit   'postcss-import': [ '15.1.0' ],
+367 silly audit   'postcss-js': [ '4.1.0' ],
+367 silly audit   'postcss-load-config': [ '6.0.1' ],
+367 silly audit   'postcss-nested': [ '6.2.0' ],
+367 silly audit   'postcss-selector-parser': [ '6.1.2' ],
+367 silly audit   resolve: [ '1.22.12' ],
+367 silly audit   sucrase: [ '3.35.1' ],
+367 silly audit   anymatch: [ '3.1.3' ],
+367 silly audit   braces: [ '3.0.3' ],
+367 silly audit   'is-binary-path': [ '2.1.0' ],
+367 silly audit   readdirp: [ '3.6.0' ],
+367 silly audit   'fill-range': [ '7.1.1' ],
+367 silly audit   '@nodelib/fs.stat': [ '2.0.5' ],
+367 silly audit   '@nodelib/fs.walk': [ '1.2.8' ],
+367 silly audit   merge2: [ '1.4.1' ],
+367 silly audit   '@nodelib/fs.scandir': [ '2.1.5' ],
+367 silly audit   fastq: [ '1.20.1' ],
+367 silly audit   'run-parallel': [ '1.2.0' ],
+367 silly audit   reusify: [ '1.1.0' ],
+367 silly audit   'to-regex-range': [ '5.0.1' ],
+367 silly audit   'binary-extensions': [ '2.3.0' ],
+367 silly audit   'is-extglob': [ '2.1.1' ],
+367 silly audit   'read-cache': [ '1.0.0' ],
+367 silly audit   'camelcase-css': [ '2.0.1' ],
+367 silly audit   cssesc: [ '3.0.0' ],
+367 silly audit   'util-deprecate': [ '1.0.2' ],
+367 silly audit   pify: [ '2.3.0' ],
+367 silly audit   'es-errors': [ '1.3.0' ],
+367 silly audit   'is-core-module': [ '2.16.2' ],
+367 silly audit   'path-parse': [ '1.0.7' ],
+367 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+367 silly audit   hasown: [ '2.0.4' ],
+367 silly audit   'function-bind': [ '1.1.2' ],
+367 silly audit   'queue-microtask': [ '1.2.3' ],
+367 silly audit   commander: [ '4.1.1' ],
+367 silly audit   'lines-and-columns': [ '1.2.4' ],
+367 silly audit   mz: [ '2.7.0' ],
+367 silly audit   pirates: [ '4.0.7' ],
+367 silly audit   'ts-interface-checker': [ '0.1.13' ],
+367 silly audit   'any-promise': [ '1.3.0' ],
+367 silly audit   'object-assign': [ '4.1.1' ],
+367 silly audit   'thenify-all': [ '1.6.0' ],
+367 silly audit   thenify: [ '3.3.1' ],
+367 silly audit   'is-number': [ '7.0.0' ]
+367 silly audit }
+368 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\lightningcss-win32-arm64-msvc
+369 silly reify mark deleted [
+369 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\lightningcss-win32-arm64-msvc'
+369 silly reify ]
+370 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\lightningcss-linux-x64-musl
+371 silly reify mark deleted [
+371 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\lightningcss-linux-x64-musl'
+371 silly reify ]
+372 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\lightningcss-linux-x64-gnu
+373 silly reify mark deleted [
+373 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\lightningcss-linux-x64-gnu'
+373 silly reify ]
+374 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\lightningcss-linux-arm64-musl
+375 silly reify mark deleted [
+375 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\lightningcss-linux-arm64-musl'
+375 silly reify ]
+376 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\lightningcss-linux-arm64-gnu
+377 silly reify mark deleted [
+377 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\lightningcss-linux-arm64-gnu'
+377 silly reify ]
+378 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\lightningcss-linux-arm-gnueabihf
+379 silly reify mark deleted [
+379 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\lightningcss-linux-arm-gnueabihf'
+379 silly reify ]
+380 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\lightningcss-freebsd-x64
+381 silly reify mark deleted [
+381 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\lightningcss-freebsd-x64'
+381 silly reify ]
+382 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\lightningcss-darwin-x64
+383 silly reify mark deleted [
+383 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\lightningcss-darwin-x64'
+383 silly reify ]
+384 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\lightningcss-darwin-arm64
+385 silly reify mark deleted [
+385 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\lightningcss-darwin-arm64'
+385 silly reify ]
+386 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\lightningcss-android-arm64
+387 silly reify mark deleted [
+387 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\lightningcss-android-arm64'
+387 silly reify ]
+388 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\fsevents
+389 silly reify mark deleted [
+389 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\fsevents'
+389 silly reify ]
+390 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\@rolldown\binding-win32-arm64-msvc
+391 silly reify mark deleted [
+391 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@rolldown\\binding-win32-arm64-msvc'
+391 silly reify ]
+392 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\@rolldown\binding-wasm32-wasi
+393 silly reify mark deleted [
+393 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@rolldown\\binding-wasm32-wasi'
+393 silly reify ]
+394 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\@emnapi\core
+395 silly reify mark deleted [
+395 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@emnapi\\core'
+395 silly reify ]
+396 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\@emnapi\runtime
+397 silly reify mark deleted [
+397 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@emnapi\\runtime'
+397 silly reify ]
+398 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\@napi-rs\wasm-runtime
+399 silly reify mark deleted [
+399 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@napi-rs\\wasm-runtime'
+399 silly reify ]
+400 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\@emnapi\wasi-threads
+401 silly reify mark deleted [
+401 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@emnapi\\wasi-threads'
+401 silly reify ]
+402 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\@tybys\wasm-util
+403 silly reify mark deleted [
+403 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@tybys\\wasm-util'
+403 silly reify ]
+404 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\@rolldown\binding-openharmony-arm64
+405 silly reify mark deleted [
+405 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@rolldown\\binding-openharmony-arm64'
+405 silly reify ]
+406 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\@rolldown\binding-linux-x64-musl
+407 silly reify mark deleted [
+407 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@rolldown\\binding-linux-x64-musl'
+407 silly reify ]
+408 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\@rolldown\binding-linux-x64-gnu
+409 silly reify mark deleted [
+409 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@rolldown\\binding-linux-x64-gnu'
+409 silly reify ]
+410 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\@rolldown\binding-linux-s390x-gnu
+411 silly reify mark deleted [
+411 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@rolldown\\binding-linux-s390x-gnu'
+411 silly reify ]
+412 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\@rolldown\binding-linux-ppc64-gnu
+413 silly reify mark deleted [
+413 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@rolldown\\binding-linux-ppc64-gnu'
+413 silly reify ]
+414 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\@rolldown\binding-linux-arm64-musl
+415 silly reify mark deleted [
+415 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@rolldown\\binding-linux-arm64-musl'
+415 silly reify ]
+416 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\@rolldown\binding-linux-arm64-gnu
+417 silly reify mark deleted [
+417 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@rolldown\\binding-linux-arm64-gnu'
+417 silly reify ]
+418 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\@rolldown\binding-linux-arm-gnueabihf
+419 silly reify mark deleted [
+419 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@rolldown\\binding-linux-arm-gnueabihf'
+419 silly reify ]
+420 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\@rolldown\binding-freebsd-x64
+421 silly reify mark deleted [
+421 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@rolldown\\binding-freebsd-x64'
+421 silly reify ]
+422 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\@rolldown\binding-darwin-x64
+423 silly reify mark deleted [
+423 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@rolldown\\binding-darwin-x64'
+423 silly reify ]
+424 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\@rolldown\binding-darwin-arm64
+425 silly reify mark deleted [
+425 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@rolldown\\binding-darwin-arm64'
+425 silly reify ]
+426 verbose reify failed optional dependency C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish\node_modules\@rolldown\binding-android-arm64
+427 silly reify mark deleted [
+427 silly reify   'C:\\Users\\Admin\\Documents\\Codex\\2026-06-10\\master-prompt-for-designing-developing-the\\work\\varahi-jyotish\\node_modules\\@rolldown\\binding-android-arm64'
+427 silly reify ]
+428 http cache is-number@https://registry.npmjs.org/is-number/-/is-number-7.0.0.tgz 0ms (cache hit)
+429 http cache thenify@https://registry.npmjs.org/thenify/-/thenify-3.3.1.tgz 1ms (cache hit)
+430 http cache thenify-all@https://registry.npmjs.org/thenify-all/-/thenify-all-1.6.0.tgz 0ms (cache hit)
+431 http cache object-assign@https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz 0ms (cache hit)
+432 http cache any-promise@https://registry.npmjs.org/any-promise/-/any-promise-1.3.0.tgz 0ms (cache hit)
+433 http cache ts-interface-checker@https://registry.npmjs.org/ts-interface-checker/-/ts-interface-checker-0.1.13.tgz 0ms (cache hit)
+434 http cache mz@https://registry.npmjs.org/mz/-/mz-2.7.0.tgz 0ms (cache hit)
+435 http cache pirates@https://registry.npmjs.org/pirates/-/pirates-4.0.7.tgz 0ms (cache hit)
+436 http cache lines-and-columns@https://registry.npmjs.org/lines-and-columns/-/lines-and-columns-1.2.4.tgz 0ms (cache hit)
+437 http cache function-bind@https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz 0ms (cache hit)
+438 http cache commander@https://registry.npmjs.org/commander/-/commander-4.1.1.tgz 0ms (cache hit)
+439 http cache queue-microtask@https://registry.npmjs.org/queue-microtask/-/queue-microtask-1.2.3.tgz 0ms (cache hit)
+440 http cache hasown@https://registry.npmjs.org/hasown/-/hasown-2.0.4.tgz 0ms (cache hit)
+441 http cache supports-preserve-symlinks-flag@https://registry.npmjs.org/supports-preserve-symlinks-flag/-/supports-preserve-symlinks-flag-1.0.0.tgz 0ms (cache hit)
+442 http cache path-parse@https://registry.npmjs.org/path-parse/-/path-parse-1.0.7.tgz 0ms (cache hit)
+443 http cache is-core-module@https://registry.npmjs.org/is-core-module/-/is-core-module-2.16.2.tgz 0ms (cache hit)
+444 http cache es-errors@https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz 0ms (cache hit)
+445 http cache pify@https://registry.npmjs.org/pify/-/pify-2.3.0.tgz 0ms (cache hit)
+446 http cache util-deprecate@https://registry.npmjs.org/util-deprecate/-/util-deprecate-1.0.2.tgz 0ms (cache hit)
+447 http cache cssesc@https://registry.npmjs.org/cssesc/-/cssesc-3.0.0.tgz 0ms (cache hit)
+448 http cache camelcase-css@https://registry.npmjs.org/camelcase-css/-/camelcase-css-2.0.1.tgz 0ms (cache hit)
+449 http cache is-extglob@https://registry.npmjs.org/is-extglob/-/is-extglob-2.1.1.tgz 0ms (cache hit)
+450 http cache read-cache@https://registry.npmjs.org/read-cache/-/read-cache-1.0.0.tgz 0ms (cache hit)
+451 http cache binary-extensions@https://registry.npmjs.org/binary-extensions/-/binary-extensions-2.3.0.tgz 0ms (cache hit)
+452 http cache to-regex-range@https://registry.npmjs.org/to-regex-range/-/to-regex-range-5.0.1.tgz 0ms (cache hit)
+453 http cache reusify@https://registry.npmjs.org/reusify/-/reusify-1.1.0.tgz 0ms (cache hit)
+454 http cache fastq@https://registry.npmjs.org/fastq/-/fastq-1.20.1.tgz 0ms (cache hit)
+455 http cache run-parallel@https://registry.npmjs.org/run-parallel/-/run-parallel-1.2.0.tgz 0ms (cache hit)
+456 http cache @nodelib/fs.scandir@https://registry.npmjs.org/@nodelib/fs.scandir/-/fs.scandir-2.1.5.tgz 0ms (cache hit)
+457 http cache merge2@https://registry.npmjs.org/merge2/-/merge2-1.4.1.tgz 0ms (cache hit)
+458 http cache @nodelib/fs.walk@https://registry.npmjs.org/@nodelib/fs.walk/-/fs.walk-1.2.8.tgz 0ms (cache hit)
+459 http cache fill-range@https://registry.npmjs.org/fill-range/-/fill-range-7.1.1.tgz 0ms (cache hit)
+460 http cache @nodelib/fs.stat@https://registry.npmjs.org/@nodelib/fs.stat/-/fs.stat-2.0.5.tgz 0ms (cache hit)
+461 http cache readdirp@https://registry.npmjs.org/readdirp/-/readdirp-3.6.0.tgz 0ms (cache hit)
+462 http cache is-binary-path@https://registry.npmjs.org/is-binary-path/-/is-binary-path-2.1.0.tgz 0ms (cache hit)
+463 http cache braces@https://registry.npmjs.org/braces/-/braces-3.0.3.tgz 0ms (cache hit)
+464 http cache anymatch@https://registry.npmjs.org/anymatch/-/anymatch-3.1.3.tgz 0ms (cache hit)
+465 http cache sucrase@https://registry.npmjs.org/sucrase/-/sucrase-3.35.1.tgz 0ms (cache hit)
+466 http cache resolve@https://registry.npmjs.org/resolve/-/resolve-1.22.12.tgz 0ms (cache hit)
+467 http cache postcss-selector-parser@https://registry.npmjs.org/postcss-selector-parser/-/postcss-selector-parser-6.1.2.tgz 0ms (cache hit)
+468 http cache postcss-nested@https://registry.npmjs.org/postcss-nested/-/postcss-nested-6.2.0.tgz 0ms (cache hit)
+469 http cache postcss-js@https://registry.npmjs.org/postcss-js/-/postcss-js-4.1.0.tgz 0ms (cache hit)
+470 http cache postcss-load-config@https://registry.npmjs.org/postcss-load-config/-/postcss-load-config-6.0.1.tgz 0ms (cache hit)
+471 http cache postcss-import@https://registry.npmjs.org/postcss-import/-/postcss-import-15.1.0.tgz 0ms (cache hit)
+472 http cache object-hash@https://registry.npmjs.org/object-hash/-/object-hash-3.0.0.tgz 0ms (cache hit)
+473 http cache normalize-path@https://registry.npmjs.org/normalize-path/-/normalize-path-3.0.0.tgz 0ms (cache hit)
+474 http cache micromatch@https://registry.npmjs.org/micromatch/-/micromatch-4.0.8.tgz 0ms (cache hit)
+475 http cache lilconfig@https://registry.npmjs.org/lilconfig/-/lilconfig-3.1.3.tgz 0ms (cache hit)
+476 http cache glob-parent@https://registry.npmjs.org/glob-parent/-/glob-parent-6.0.2.tgz 0ms (cache hit)
+477 http cache is-glob@https://registry.npmjs.org/is-glob/-/is-glob-4.0.3.tgz 0ms (cache hit)
+478 http cache fast-glob@https://registry.npmjs.org/fast-glob/-/fast-glob-3.3.3.tgz 0ms (cache hit)
+479 http cache dlv@https://registry.npmjs.org/dlv/-/dlv-1.1.3.tgz 0ms (cache hit)
+480 http cache didyoumean@https://registry.npmjs.org/didyoumean/-/didyoumean-1.2.2.tgz 0ms (cache hit)
+481 http cache chokidar@https://registry.npmjs.org/chokidar/-/chokidar-3.6.0.tgz 0ms (cache hit)
+482 http cache arg@https://registry.npmjs.org/arg/-/arg-5.0.2.tgz 0ms (cache hit)
+483 http cache picomatch@https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz 0ms (cache hit)
+484 http cache picomatch@https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz 0ms (cache hit)
+485 http cache tailwindcss@https://registry.npmjs.org/tailwindcss/-/tailwindcss-3.4.19.tgz 0ms (cache hit)
+486 http cache picomatch@https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz 0ms (cache hit)
+487 silly tarball no local data for is-number@https://registry.npmjs.org/is-number/-/is-number-7.0.0.tgz. Extracting by manifest.
+488 http cache glob-parent@https://registry.npmjs.org/glob-parent/-/glob-parent-5.1.2.tgz 0ms (cache hit)
+489 silly tarball no local data for thenify@https://registry.npmjs.org/thenify/-/thenify-3.3.1.tgz. Extracting by manifest.
+490 http cache jiti@https://registry.npmjs.org/jiti/-/jiti-1.21.7.tgz 0ms (cache hit)
+491 http cache glob-parent@https://registry.npmjs.org/glob-parent/-/glob-parent-5.1.2.tgz 0ms (cache hit)
+492 silly tarball no local data for thenify-all@https://registry.npmjs.org/thenify-all/-/thenify-all-1.6.0.tgz. Extracting by manifest.
+493 silly tarball no local data for object-assign@https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz. Extracting by manifest.
+494 silly tarball no local data for any-promise@https://registry.npmjs.org/any-promise/-/any-promise-1.3.0.tgz. Extracting by manifest.
+495 silly tarball no local data for ts-interface-checker@https://registry.npmjs.org/ts-interface-checker/-/ts-interface-checker-0.1.13.tgz. Extracting by manifest.
+496 silly tarball no local data for mz@https://registry.npmjs.org/mz/-/mz-2.7.0.tgz. Extracting by manifest.
+497 silly tarball no local data for pirates@https://registry.npmjs.org/pirates/-/pirates-4.0.7.tgz. Extracting by manifest.
+498 silly tarball no local data for lines-and-columns@https://registry.npmjs.org/lines-and-columns/-/lines-and-columns-1.2.4.tgz. Extracting by manifest.
+499 silly tarball no local data for function-bind@https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz. Extracting by manifest.
+500 silly tarball no local data for commander@https://registry.npmjs.org/commander/-/commander-4.1.1.tgz. Extracting by manifest.
+501 silly tarball no local data for queue-microtask@https://registry.npmjs.org/queue-microtask/-/queue-microtask-1.2.3.tgz. Extracting by manifest.
+502 silly tarball no local data for hasown@https://registry.npmjs.org/hasown/-/hasown-2.0.4.tgz. Extracting by manifest.
+503 silly tarball no local data for supports-preserve-symlinks-flag@https://registry.npmjs.org/supports-preserve-symlinks-flag/-/supports-preserve-symlinks-flag-1.0.0.tgz. Extracting by manifest.
+504 silly tarball no local data for path-parse@https://registry.npmjs.org/path-parse/-/path-parse-1.0.7.tgz. Extracting by manifest.
+505 silly tarball no local data for is-core-module@https://registry.npmjs.org/is-core-module/-/is-core-module-2.16.2.tgz. Extracting by manifest.
+506 silly tarball no local data for es-errors@https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz. Extracting by manifest.
+507 silly tarball no local data for pify@https://registry.npmjs.org/pify/-/pify-2.3.0.tgz. Extracting by manifest.
+508 silly tarball no local data for util-deprecate@https://registry.npmjs.org/util-deprecate/-/util-deprecate-1.0.2.tgz. Extracting by manifest.
+509 silly tarball no local data for cssesc@https://registry.npmjs.org/cssesc/-/cssesc-3.0.0.tgz. Extracting by manifest.
+510 silly tarball no local data for camelcase-css@https://registry.npmjs.org/camelcase-css/-/camelcase-css-2.0.1.tgz. Extracting by manifest.
+511 silly tarball no local data for is-extglob@https://registry.npmjs.org/is-extglob/-/is-extglob-2.1.1.tgz. Extracting by manifest.
+512 silly tarball no local data for read-cache@https://registry.npmjs.org/read-cache/-/read-cache-1.0.0.tgz. Extracting by manifest.
+513 silly tarball no local data for binary-extensions@https://registry.npmjs.org/binary-extensions/-/binary-extensions-2.3.0.tgz. Extracting by manifest.
+514 silly tarball no local data for to-regex-range@https://registry.npmjs.org/to-regex-range/-/to-regex-range-5.0.1.tgz. Extracting by manifest.
+515 silly tarball no local data for reusify@https://registry.npmjs.org/reusify/-/reusify-1.1.0.tgz. Extracting by manifest.
+516 silly tarball no local data for fastq@https://registry.npmjs.org/fastq/-/fastq-1.20.1.tgz. Extracting by manifest.
+517 silly tarball no local data for run-parallel@https://registry.npmjs.org/run-parallel/-/run-parallel-1.2.0.tgz. Extracting by manifest.
+518 silly tarball no local data for @nodelib/fs.scandir@https://registry.npmjs.org/@nodelib/fs.scandir/-/fs.scandir-2.1.5.tgz. Extracting by manifest.
+519 silly tarball no local data for merge2@https://registry.npmjs.org/merge2/-/merge2-1.4.1.tgz. Extracting by manifest.
+520 silly tarball no local data for @nodelib/fs.walk@https://registry.npmjs.org/@nodelib/fs.walk/-/fs.walk-1.2.8.tgz. Extracting by manifest.
+521 silly tarball no local data for fill-range@https://registry.npmjs.org/fill-range/-/fill-range-7.1.1.tgz. Extracting by manifest.
+522 silly tarball no local data for @nodelib/fs.stat@https://registry.npmjs.org/@nodelib/fs.stat/-/fs.stat-2.0.5.tgz. Extracting by manifest.
+523 silly tarball no local data for readdirp@https://registry.npmjs.org/readdirp/-/readdirp-3.6.0.tgz. Extracting by manifest.
+524 silly tarball no local data for is-binary-path@https://registry.npmjs.org/is-binary-path/-/is-binary-path-2.1.0.tgz. Extracting by manifest.
+525 silly tarball no local data for braces@https://registry.npmjs.org/braces/-/braces-3.0.3.tgz. Extracting by manifest.
+526 silly tarball no local data for anymatch@https://registry.npmjs.org/anymatch/-/anymatch-3.1.3.tgz. Extracting by manifest.
+527 silly tarball no local data for sucrase@https://registry.npmjs.org/sucrase/-/sucrase-3.35.1.tgz. Extracting by manifest.
+528 silly tarball no local data for resolve@https://registry.npmjs.org/resolve/-/resolve-1.22.12.tgz. Extracting by manifest.
+529 silly tarball no local data for postcss-selector-parser@https://registry.npmjs.org/postcss-selector-parser/-/postcss-selector-parser-6.1.2.tgz. Extracting by manifest.
+530 silly tarball no local data for postcss-nested@https://registry.npmjs.org/postcss-nested/-/postcss-nested-6.2.0.tgz. Extracting by manifest.
+531 silly tarball no local data for postcss-js@https://registry.npmjs.org/postcss-js/-/postcss-js-4.1.0.tgz. Extracting by manifest.
+532 silly tarball no local data for postcss-load-config@https://registry.npmjs.org/postcss-load-config/-/postcss-load-config-6.0.1.tgz. Extracting by manifest.
+533 silly tarball no local data for postcss-import@https://registry.npmjs.org/postcss-import/-/postcss-import-15.1.0.tgz. Extracting by manifest.
+534 silly tarball no local data for object-hash@https://registry.npmjs.org/object-hash/-/object-hash-3.0.0.tgz. Extracting by manifest.
+535 silly tarball no local data for normalize-path@https://registry.npmjs.org/normalize-path/-/normalize-path-3.0.0.tgz. Extracting by manifest.
+536 silly tarball no local data for micromatch@https://registry.npmjs.org/micromatch/-/micromatch-4.0.8.tgz. Extracting by manifest.
+537 silly tarball no local data for lilconfig@https://registry.npmjs.org/lilconfig/-/lilconfig-3.1.3.tgz. Extracting by manifest.
+538 silly tarball no local data for glob-parent@https://registry.npmjs.org/glob-parent/-/glob-parent-6.0.2.tgz. Extracting by manifest.
+539 silly tarball no local data for is-glob@https://registry.npmjs.org/is-glob/-/is-glob-4.0.3.tgz. Extracting by manifest.
+540 silly tarball no local data for fast-glob@https://registry.npmjs.org/fast-glob/-/fast-glob-3.3.3.tgz. Extracting by manifest.
+541 silly tarball no local data for dlv@https://registry.npmjs.org/dlv/-/dlv-1.1.3.tgz. Extracting by manifest.
+542 silly tarball no local data for didyoumean@https://registry.npmjs.org/didyoumean/-/didyoumean-1.2.2.tgz. Extracting by manifest.
+543 silly tarball no local data for chokidar@https://registry.npmjs.org/chokidar/-/chokidar-3.6.0.tgz. Extracting by manifest.
+544 silly tarball no local data for arg@https://registry.npmjs.org/arg/-/arg-5.0.2.tgz. Extracting by manifest.
+545 silly tarball no local data for picomatch@https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz. Extracting by manifest.
+546 silly tarball no local data for picomatch@https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz. Extracting by manifest.
+547 silly tarball no local data for tailwindcss@https://registry.npmjs.org/tailwindcss/-/tailwindcss-3.4.19.tgz. Extracting by manifest.
+548 silly tarball no local data for picomatch@https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz. Extracting by manifest.
+549 silly tarball no local data for glob-parent@https://registry.npmjs.org/glob-parent/-/glob-parent-5.1.2.tgz. Extracting by manifest.
+550 silly tarball no local data for jiti@https://registry.npmjs.org/jiti/-/jiti-1.21.7.tgz. Extracting by manifest.
+551 silly tarball no local data for glob-parent@https://registry.npmjs.org/glob-parent/-/glob-parent-5.1.2.tgz. Extracting by manifest.
+552 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 522ms
+553 silly audit report {}
+554 http fetch GET 200 https://registry.npmjs.org/thenify/-/thenify-3.3.1.tgz 472ms (cache miss)
+555 http fetch GET 200 https://registry.npmjs.org/is-number/-/is-number-7.0.0.tgz 477ms (cache miss)
+556 http fetch GET 200 https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz 489ms (cache miss)
+557 http fetch GET 200 https://registry.npmjs.org/thenify-all/-/thenify-all-1.6.0.tgz 491ms (cache miss)
+558 http fetch GET 200 https://registry.npmjs.org/path-parse/-/path-parse-1.0.7.tgz 507ms (cache miss)
+559 http fetch GET 200 https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz 534ms (cache miss)
+560 http fetch GET 200 https://registry.npmjs.org/pify/-/pify-2.3.0.tgz 536ms (cache miss)
+561 http fetch GET 200 https://registry.npmjs.org/camelcase-css/-/camelcase-css-2.0.1.tgz 575ms (cache miss)
+562 http fetch GET 200 https://registry.npmjs.org/util-deprecate/-/util-deprecate-1.0.2.tgz 620ms (cache miss)
+563 http fetch GET 200 https://registry.npmjs.org/is-extglob/-/is-extglob-2.1.1.tgz 644ms (cache miss)
+564 http fetch GET 200 https://registry.npmjs.org/reusify/-/reusify-1.1.0.tgz 682ms (cache miss)
+565 http fetch GET 200 https://registry.npmjs.org/binary-extensions/-/binary-extensions-2.3.0.tgz 688ms (cache miss)
+566 http fetch GET 200 https://registry.npmjs.org/to-regex-range/-/to-regex-range-5.0.1.tgz 720ms (cache miss)
+567 http fetch GET 200 https://registry.npmjs.org/read-cache/-/read-cache-1.0.0.tgz 756ms (cache miss)
+568 http fetch GET 200 https://registry.npmjs.org/lines-and-columns/-/lines-and-columns-1.2.4.tgz 841ms (cache miss)
+569 http fetch GET 200 https://registry.npmjs.org/merge2/-/merge2-1.4.1.tgz 831ms (cache miss)
+570 http fetch GET 200 https://registry.npmjs.org/cssesc/-/cssesc-3.0.0.tgz 850ms (cache miss)
+571 http fetch GET 200 https://registry.npmjs.org/@nodelib/fs.scandir/-/fs.scandir-2.1.5.tgz 844ms (cache miss)
+572 http fetch GET 200 https://registry.npmjs.org/pirates/-/pirates-4.0.7.tgz 889ms (cache miss)
+573 http fetch GET 200 https://registry.npmjs.org/run-parallel/-/run-parallel-1.2.0.tgz 862ms (cache miss)
+574 http fetch GET 200 https://registry.npmjs.org/queue-microtask/-/queue-microtask-1.2.3.tgz 913ms (cache miss)
+575 http fetch GET 200 https://registry.npmjs.org/fill-range/-/fill-range-7.1.1.tgz 912ms (cache miss)
+576 http fetch GET 200 https://registry.npmjs.org/is-binary-path/-/is-binary-path-2.1.0.tgz 944ms (cache miss)
+577 http fetch GET 200 https://registry.npmjs.org/postcss-nested/-/postcss-nested-6.2.0.tgz 944ms (cache miss)
+578 http fetch GET 200 https://registry.npmjs.org/postcss-js/-/postcss-js-4.1.0.tgz 940ms (cache miss)
+579 http fetch GET 200 https://registry.npmjs.org/ts-interface-checker/-/ts-interface-checker-0.1.13.tgz 1001ms (cache miss)
+580 http fetch GET 200 https://registry.npmjs.org/is-core-module/-/is-core-module-2.16.2.tgz 988ms (cache miss)
+581 http fetch GET 200 https://registry.npmjs.org/dlv/-/dlv-1.1.3.tgz 948ms (cache miss)
+582 http fetch GET 200 https://registry.npmjs.org/anymatch/-/anymatch-3.1.3.tgz 977ms (cache miss)
+583 http fetch GET 200 https://registry.npmjs.org/normalize-path/-/normalize-path-3.0.0.tgz 978ms (cache miss)
+584 http fetch GET 200 https://registry.npmjs.org/glob-parent/-/glob-parent-6.0.2.tgz 980ms (cache miss)
+585 http fetch GET 200 https://registry.npmjs.org/is-glob/-/is-glob-4.0.3.tgz 992ms (cache miss)
+586 http fetch GET 200 https://registry.npmjs.org/glob-parent/-/glob-parent-5.1.2.tgz 985ms (cache miss)
+587 http fetch GET 200 https://registry.npmjs.org/didyoumean/-/didyoumean-1.2.2.tgz 1005ms (cache miss)
+588 http fetch GET 200 https://registry.npmjs.org/object-hash/-/object-hash-3.0.0.tgz 1019ms (cache miss)
+589 http fetch GET 200 https://registry.npmjs.org/readdirp/-/readdirp-3.6.0.tgz 1081ms (cache miss)
+590 http fetch GET 200 https://registry.npmjs.org/lilconfig/-/lilconfig-3.1.3.tgz 1073ms (cache miss)
+591 http fetch GET 200 https://registry.npmjs.org/hasown/-/hasown-2.0.4.tgz 1138ms (cache miss)
+592 http fetch GET 200 https://registry.npmjs.org/mz/-/mz-2.7.0.tgz 1152ms (cache miss)
+593 http fetch GET 200 https://registry.npmjs.org/arg/-/arg-5.0.2.tgz 1106ms (cache miss)
+594 http fetch GET 200 https://registry.npmjs.org/supports-preserve-symlinks-flag/-/supports-preserve-symlinks-flag-1.0.0.tgz 1166ms (cache miss)
+595 http fetch GET 200 https://registry.npmjs.org/glob-parent/-/glob-parent-5.1.2.tgz 1104ms (cache miss)
+596 http fetch GET 200 https://registry.npmjs.org/commander/-/commander-4.1.1.tgz 1192ms (cache miss)
+597 http fetch GET 200 https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz 1213ms (cache miss)
+598 http fetch GET 200 https://registry.npmjs.org/postcss-load-config/-/postcss-load-config-6.0.1.tgz 1174ms (cache miss)
+599 http fetch GET 200 https://registry.npmjs.org/chokidar/-/chokidar-3.6.0.tgz 1161ms (cache miss)
+600 http fetch GET 200 https://registry.npmjs.org/micromatch/-/micromatch-4.0.8.tgz 1174ms (cache miss)
+601 http fetch GET 200 https://registry.npmjs.org/fastq/-/fastq-1.20.1.tgz 1258ms (cache miss)
+602 http fetch GET 200 https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz 1218ms (cache miss)
+603 http fetch GET 200 https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz 1269ms (cache miss)
+604 http fetch GET 200 https://registry.npmjs.org/postcss-import/-/postcss-import-15.1.0.tgz 1310ms (cache miss)
+605 http fetch GET 200 https://registry.npmjs.org/braces/-/braces-3.0.3.tgz 1326ms (cache miss)
+606 http fetch GET 200 https://registry.npmjs.org/@nodelib/fs.stat/-/fs.stat-2.0.5.tgz 1344ms (cache miss)
+607 http fetch GET 200 https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz 1315ms (cache miss)
+608 http fetch GET 200 https://registry.npmjs.org/@nodelib/fs.walk/-/fs.walk-1.2.8.tgz 1491ms (cache miss)
+609 http fetch GET 200 https://registry.npmjs.org/any-promise/-/any-promise-1.3.0.tgz 1550ms (cache miss)
+610 http fetch GET 200 https://registry.npmjs.org/jiti/-/jiti-1.21.7.tgz 1637ms (cache miss)
+611 http fetch GET 200 https://registry.npmjs.org/postcss-selector-parser/-/postcss-selector-parser-6.1.2.tgz 1679ms (cache miss)
+612 http fetch GET 200 https://registry.npmjs.org/fast-glob/-/fast-glob-3.3.3.tgz 1764ms (cache miss)
+613 http fetch GET 200 https://registry.npmjs.org/resolve/-/resolve-1.22.12.tgz 2342ms (cache miss)
+614 http fetch GET 200 https://registry.npmjs.org/sucrase/-/sucrase-3.35.1.tgz 3147ms (cache miss)
+615 http fetch GET 200 https://registry.npmjs.org/tailwindcss/-/tailwindcss-3.4.19.tgz 3516ms (cache miss)
+616 silly ADD node_modules/is-number
+617 silly ADD node_modules/thenify
+618 silly ADD node_modules/thenify-all
+619 silly ADD node_modules/object-assign
+620 silly ADD node_modules/any-promise
+621 silly ADD node_modules/ts-interface-checker
+622 silly ADD node_modules/pirates
+623 silly ADD node_modules/mz
+624 silly ADD node_modules/lines-and-columns
+625 silly ADD node_modules/commander
+626 silly ADD node_modules/queue-microtask
+627 silly ADD node_modules/function-bind
+628 silly ADD node_modules/hasown
+629 silly ADD node_modules/supports-preserve-symlinks-flag
+630 silly ADD node_modules/path-parse
+631 silly ADD node_modules/is-core-module
+632 silly ADD node_modules/es-errors
+633 silly ADD node_modules/pify
+634 silly ADD node_modules/util-deprecate
+635 silly ADD node_modules/cssesc
+636 silly ADD node_modules/camelcase-css
+637 silly ADD node_modules/read-cache
+638 silly ADD node_modules/is-extglob
+639 silly ADD node_modules/binary-extensions
+640 silly ADD node_modules/to-regex-range
+641 silly ADD node_modules/reusify
+642 silly ADD node_modules/run-parallel
+643 silly ADD node_modules/fastq
+644 silly ADD node_modules/@nodelib/fs.scandir
+645 silly ADD node_modules/merge2
+646 silly ADD node_modules/@nodelib/fs.walk
+647 silly ADD node_modules/@nodelib/fs.stat
+648 silly ADD node_modules/fill-range
+649 silly ADD node_modules/readdirp
+650 silly ADD node_modules/readdirp/node_modules/picomatch
+651 silly ADD node_modules/is-binary-path
+652 silly ADD node_modules/braces
+653 silly ADD node_modules/anymatch
+654 silly ADD node_modules/anymatch/node_modules/picomatch
+655 silly ADD node_modules/sucrase
+656 silly ADD node_modules/resolve
+657 silly ADD node_modules/postcss-selector-parser
+658 silly ADD node_modules/postcss-nested
+659 silly ADD node_modules/postcss-load-config
+660 silly ADD node_modules/postcss-js
+661 silly ADD node_modules/postcss-import
+662 silly ADD node_modules/object-hash
+663 silly ADD node_modules/normalize-path
+664 silly ADD node_modules/micromatch
+665 silly ADD node_modules/micromatch/node_modules/picomatch
+666 silly ADD node_modules/lilconfig
+667 silly ADD node_modules/is-glob
+668 silly ADD node_modules/glob-parent
+669 silly ADD node_modules/fast-glob
+670 silly ADD node_modules/fast-glob/node_modules/glob-parent
+671 silly ADD node_modules/dlv
+672 silly ADD node_modules/didyoumean
+673 silly ADD node_modules/chokidar
+674 silly ADD node_modules/chokidar/node_modules/glob-parent
+675 silly ADD node_modules/arg
+676 silly ADD
+677 silly ADD
+678 silly ADD
+679 silly ADD
+680 silly ADD
+681 silly ADD
+682 silly ADD
+683 silly ADD
+684 silly ADD
+685 silly ADD
+686 silly ADD
+687 silly ADD
+688 silly ADD
+689 silly ADD
+690 silly ADD
+691 silly ADD
+692 silly ADD
+693 silly ADD
+694 silly ADD
+695 silly ADD
+696 silly ADD
+697 silly ADD
+698 silly ADD
+699 silly ADD
+700 silly ADD
+701 silly REMOVE node_modules/tapable
+702 silly CHANGE node_modules/tailwindcss
+703 silly ADD node_modules/tailwindcss/node_modules/jiti
+704 silly REMOVE node_modules/magic-string
+705 silly REMOVE node_modules/graceful-fs
+706 silly REMOVE node_modules/enhanced-resolve
+707 silly REMOVE node_modules/@tailwindcss/postcss
+708 silly REMOVE node_modules/@tailwindcss/oxide-win32-x64-msvc
+709 silly REMOVE node_modules/@tailwindcss/oxide
+710 silly REMOVE node_modules/@tailwindcss/node
+711 silly REMOVE node_modules/@jridgewell/remapping
+712 verbose cwd C:\Users\Admin\Documents\Codex\2026-06-10\master-prompt-for-designing-developing-the\work\varahi-jyotish
+713 verbose os Windows_NT 10.0.26200
+714 verbose node v22.18.0
+715 verbose npm  v10.9.3
+716 verbose exit 0
+717 info ok

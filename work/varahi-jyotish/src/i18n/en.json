@@ -1,0 +1,69 @@
+{
+  "nav": {
+    "about": "About",
+    "services": "Services",
+    "products": "Products",
+    "gallery": "Gallery",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "Vedic Astrology & Religious Services",
+    "title": "SHRI MAA VARAHI JYOTISH KARYALAY",
+    "tagline": "Guiding lives through Vedic wisdom, astrology, poojas, havans, and sacred rituals.",
+    "book": "Book Consultation",
+    "call": "Call Now",
+    "whatsapp": "WhatsApp",
+    "pandit": "Shastri Mayur Shukal"
+  },
+  "about": {
+    "eyebrow": "About the Pandit",
+    "title": "Devotional service rooted in Vedic tradition",
+    "body": "Shastri Mayur Shukal is a dedicated Vedic priest and astrologer who performs religious ceremonies with devotion, authenticity, and respect for family traditions. From astrology consultations to poojas, havans, kathas, and Vastu guidance, every service is offered with care and spiritual discipline.",
+    "statYears": "Vedic guidance",
+    "statFamilies": "Family-focused rituals",
+    "statServices": "Ceremonies & consultations"
+  },
+  "services": {
+    "eyebrow": "Sacred Services",
+    "title": "Poojas, kathas, astrology and Vedic rituals",
+    "learn": "Learn More"
+  },
+  "products": {
+    "eyebrow": "Spiritual Products",
+    "title": "Sacred items for daily sadhana and remedies",
+    "cta": "Ask Availability"
+  },
+  "why": {
+    "eyebrow": "Why Choose Us",
+    "title": "Trusted, respectful and family-oriented guidance"
+  },
+  "gallery": {
+    "eyebrow": "Gallery",
+    "title": "Ritual setups, poojas and spiritual offerings"
+  },
+  "testimonials": {
+    "eyebrow": "Testimonials",
+    "title": "Words from families and devotees"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Common questions before booking"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Book a consultation or ceremony",
+    "body": "Call or message to discuss astrology guidance, pooja dates, havan arrangements, Vastu consultation, or spiritual product availability.",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "name": "Full Name",
+    "message": "How can we help?",
+    "submit": "Send Inquiry",
+    "address": "Office address available on request"
+  },
+  "footer": {
+    "quick": "Quick Links",
+    "contact": "Contact Details",
+    "rights": "All rights reserved."
+  }
+}

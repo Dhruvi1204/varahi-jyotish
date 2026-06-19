@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #3d2b1f;
+  background: #fff8f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: Inter, 'Noto Sans Gujarati', system-ui, sans-serif;
+}
+
+button,
+a,
+input,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@layer components {
+  .section {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+
+  .btn-primary {
+    @apply inline-flex min-h-11 items-center gap-2 rounded-full bg-saffron px-5 py-3 font-extrabold text-white transition duration-200 hover:scale-[1.02] hover:bg-maroon focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold;
+  }
+
+  .btn-ghost {
+    @apply inline-flex min-h-11 items-center gap-2 rounded-full border border-gold/50 bg-white/10 px-5 py-3 font-extrabold text-white backdrop-blur transition duration-200 hover:scale-[1.02] hover:bg-white/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold;
+  }
+
+  .field {
+    @apply w-full rounded-[8px] border border-border bg-white px-4 py-3 text-brown shadow-sm outline-none transition focus:border-gold focus:ring-4 focus:ring-gold/20;
+  }
+}
+
+.motif {
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.16) 0 2px, transparent 2px 100%),
+    radial-gradient(circle at 0 0, rgba(123, 30, 30, 0.12) 0 18%, transparent 19% 100%);
+  background-size: 30px 30px, 170px 170px;
+}
+
+.mandala {
+  background:
+    repeating-radial-gradient(circle at center, rgba(255, 255, 255, 0.28) 0 2px, transparent 2px 18px),
+    conic-gradient(from 20deg, transparent, rgba(255, 255, 255, 0.28), transparent, rgba(212, 175, 55, 0.35), transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
